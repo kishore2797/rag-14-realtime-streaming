@@ -68,6 +68,17 @@ npm run dev
 
 Open http://localhost:5173 — ingest documents live, watch streaming answers.
 
+## 📦 Example
+
+A minimal runnable example is in the `example/` folder:
+
+```bash
+cd example
+python example.py
+```
+
+It simulates streaming tokens (in production you’d use SSE or WebSocket).
+
 ## 📖 What You'll Learn
 
 1. Why incremental indexing is essential for production RAG
